@@ -1,6 +1,6 @@
 This repository computes the Conceptual Complexity Index (CCI) developed in 'Getting through: communicating complex information' (McMahon and Naylor), Bank of England Staff Working Paper 1,047 and CEPR Discussion Paper 18,357.
 
-**Current version (November 2026, work in progress): see the folder `Nov26S_work_in_progress/` and its README.** It holds the code and the dictionary used in the revised version of the paper: a rebuilt dictionary of 5,236 terms and a fourth feature of the index (the degree of specialisation of the jargon). Users wanting the measure should start there.
+**Current version (November 2026, work in progress): see the folder `Nov26S_work_in_progress/` and its README.** It holds the code and the dictionary of a new version of the paper that is in preparation and not yet public: a rebuilt dictionary of 5,236 terms and a fourth feature of the index (the degree of specialisation of the jargon). The Working Paper uses the earlier files below. Users wanting the current measure should start with the folder.
 
 The files below are the earlier version, as in the Working Paper, and are kept unchanged.
 

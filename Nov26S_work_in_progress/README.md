@@ -1,8 +1,8 @@
 # The Conceptual Complexity Index (CCI): November 2026 version, work in progress
 
-This folder holds the current version of the CCI from McMahon and Naylor, *Getting Through: Communicating Complex Information* (revised version in preparation; the earlier version is Bank of England Staff Working Paper 1,047 and CEPR Discussion Paper 18,357). It is the code and dictionary used for every score in the revised paper. It is shared as work in progress: see "What may still change" below.
+This folder holds the current, work-in-progress version of the CCI from McMahon and Naylor, *Getting Through: Communicating Complex Information*. The publicly available version of the paper (Bank of England Staff Working Paper 1,047; CEPR Discussion Paper 18,357) uses the earlier index and dictionary in the repository's root folder. A new version of the paper, which uses the index in this folder, is in preparation and not yet public. See "What may still change" below.
 
-The files in the repository's root folder (`CCI_functions_Mar26.R`, `jargon_dictionary_Mar26.Rda`) are the earlier, submitted version and are unchanged.
+The files in the repository's root folder (`CCI_functions_Mar26.R`, `jargon_dictionary_Mar26.Rda`) are the Working Paper's version and are unchanged.
 
 ## What the index measures
 
@@ -13,7 +13,7 @@ The CCI scores a text for the conceptual complexity of its language: how much sp
 3. **Breadth within a topic:** within each topic, using many distinct terms counts for more than repeating one (parameter α = 2).
 4. **Number of topics:** jargon spread over more topics counts for more than the same jargon in one topic (parameter v = 90).
 
-The index is reported on a 0–100 scale. For reference (the paper's Table 1, averages by text type): UK Budget speeches 6.4; Simple Wikipedia economics articles 8.2; *The Economist* on monetary policy 13.6; the St Louis Fed's *Page One Economics* essays 21.7; *AER* abstracts 22.5; macroeconomics textbooks from about 20–24 (introductory) through 28–36 (intermediate) to 42–51 (graduate). The Bank of England's Monetary Policy Summaries in the example below score mostly between 20 and 30.
+The index is reported on a 0–100 scale. For reference (averages by text type, from the version of the paper in preparation): UK Budget speeches 6.4; Simple Wikipedia economics articles 8.2; *The Economist* on monetary policy 13.6; the St Louis Fed's *Page One Economics* essays 21.7; *AER* abstracts 22.5; macroeconomics textbooks from about 20–24 (introductory) through 28–36 (intermediate) to 42–51 (graduate). The Bank of England's Monetary Policy Summaries in the example below score mostly between 20 and 30.
 
 ## Files
 
@@ -40,13 +40,13 @@ The dictionary is built for economics and macroeconomic policy. The method appli
 
 ## What may still change
 
-- **The parameters** λ = 0.5, α = 2 and v = 90 are calibrated. A survey in which readers judge which of two passages is harder is designed and will estimate λ and α; those estimates will then replace the calibration. Rankings of texts are robust to the calibration (the paper reports a grid); levels may move by a few points.
-- **The dictionary** was built in November 2026 by a staged, reproducible procedure (published glossaries and indexes, terms mined from a corpus of central bank and economics texts and coded against the glossary dictionary, author confirmation). A small number of terms may still be added or removed before the paper is final.
-- The online calculator at the project page still runs the earlier (March 2026) version.
+- **The parameters** λ = 0.5, α = 2 and v = 90 are calibrated. A survey in which readers judge which of two passages is harder is designed and will estimate λ and α; those estimates will then replace the calibration. Rankings of texts are robust to the calibration; levels may move by a few points.
+- **The dictionary** was built in November 2026 by a staged, reproducible procedure (published glossaries and indexes, terms mined from a corpus of central bank and economics texts and coded against the glossary dictionary, author confirmation). A small number of terms may still be added or removed before the new version of the paper is final.
+- The Working Paper describes the earlier index (three features; the dictionary in the root folder). A description of this version will appear with the new version of the paper. The online calculator at the project page also still runs the earlier version.
 
 ## Citation
 
-McMahon, M. and M. Naylor, "Getting Through: Communicating Complex Information", revised version in preparation (2026). Earlier version: Bank of England Staff Working Paper No. 1,047 (2023); CEPR Discussion Paper 18,357.
+McMahon, M. and M. Naylor, "Getting Through: Communicating Complex Information", Bank of England Staff Working Paper No. 1,047 (2023); CEPR Discussion Paper 18,357. If you use this folder's version, please say so ("November 2026 work-in-progress version of the CCI, github.com/MatthewNaylorEcon/Getting-through"); a new version of the paper describing it is in preparation.
 
 Please cite the paper if you use the index, and let us know what you use it for: we are keen to hear.
 

@@ -8,7 +8,7 @@
 ###     Feature 3  the breadth of distinct terms within a topic, alpha = 2 (PoJstar);
 ###     Feature 4  the number of topics the jargon spans, v = 90, T_bar = 10 topics (Phi_d).
 ###   CCI = 100 x sum over topics of the breadth-adjusted jargon words x Phi_d / words in the text.
-### The code is the function used for every score in the revised paper. Steps: (1) tokenise; (2) guards: listed common
+### The code is the function used for every score in the new version of the paper now in preparation (not yet public). Steps: (1) tokenise; (2) guards: listed common
 ###   words that share a stem with a single-word term are kept apart from it; (3) stem, compound the phrases, keep the
 ###   dictionary terms; (4) basic-tier term counts times w_basic; (5) Features 1-4 and the CCI.
 ### Usage:
